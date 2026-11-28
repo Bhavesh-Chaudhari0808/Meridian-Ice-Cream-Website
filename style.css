@@ -1,0 +1,519 @@
+/* *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.mainParent{
+    height: 150vh;
+    width: 100%;
+    background-color: rgb(250, 176, 168);
+
+}
+.navbar{
+    height: 200px;
+    width: 100%;
+    background-color: crimson;
+    display: flex;
+    justify-content: space-between;
+}
+.navbar .child{
+    height: 100px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top:75px ;
+}
+.navbar .first{
+    justify-content: center;
+}
+.navbar .first i{
+    font-size: 45px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.navbar .second{
+    width: 280px;
+}
+.navbar .third i{
+    justify-content: left;
+    padding-left: 50px;
+    font-size: 45px;
+    color: white;
+    background-color: crimson;
+    border-radius: 50%;
+}
+.navbar .third i:hover{
+    transform: scale(0.8);
+    color: gainsboro;
+    transition: 0.7s;
+}
+.third{
+    margin-right: 60px;
+}
+.home{
+    height: 1000px;
+    width: 100%;
+    position: relative;
+    top: 100px;
+    background: url("./images/Meredian-Banner-Home.webp");
+    background-size: cover;
+    margin-top: -97px;
+}
+.home .homeContent{
+    background-color: yellow;
+    height: 600px;
+    width: 700px;
+    position: absolute;
+    top: 50px;
+    font-size: 32px;
+}*/
+
+ 
+ *{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.mainParent{
+    height: 1000px;
+    width: 100%;
+    background-color: white;
+}
+.navbar{
+    height: 100px;
+    width: 100%;
+    background-color: rgba(224, 11, 46);
+    display: flex;
+    justify-content:space-around ;
+    position: fixed;    
+    z-index: 1;
+}
+.navbar .child{
+    width: 200px;
+    /* background-color: yellow; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+
+}
+.first i{
+    font-size: 40px;
+    color: white;
+}
+.second{
+    width: 300px;
+}
+.navbar .third i{
+    justify-content: left;
+    padding: 10px;
+    font-size: 30px;
+    background-color: #d9023e;
+    border-radius: 50%;
+    color: white;
+}
+.navbar .third i:hover{
+    transform: scale(0.8);
+    color: gainsboro;
+    transition: 0.7s;
+}
+.home{
+    height: 480px;
+    width: 100%;
+    background-image: url(Project_Images/Meredian-Banner-Home.webp);
+    background-size: cover;
+    position: relative;
+    top: 100px;
+}
+.homeContent h1{
+    position: relative;
+    top: 150px;
+    /* left: 250px; */
+   left: 100px;
+    font-weight: 300;
+    font-size: 50px;
+    color: rgba(89, 75, 58);
+    font-family: "Ubuntu", sans-serif;
+   font-weight: 300;
+   font-style: normal;   
+}
+.homeContent p{
+    position: relative;
+    top: 170px;
+    left: 100px;
+    
+    font-weight: 200;
+    color: rgba(89, 75, 58);
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    
+}
+.homeContent button{
+    position: relative;
+    top: 185px;
+    left: 100px;
+    font-weight: 200;
+    background-color: #534535;
+    color: white;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    padding: 13px 8px;
+    border: rgb(240, 231, 231) solid;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+}
+.homeContent button:hover{
+    background-color: white;
+    border: 1px solid crimson;
+    color: crimson;
+}
+.result{
+    margin-top: -25px;
+    height: 400px;
+    width: 100%;
+   
+    position: relative;
+    top: 122px;
+}
+.result .heading{
+    height: 100px;
+    width: 100%;
+   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.result .cards{
+    height: 300px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.result .cards .card{
+    height: 200px;
+    width: 220px;
+    background-color: rgb(251, 236, 239);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+.result .cards .card i{
+    font-size: 60px;
+    color: crimson;
+}
+.result .cards .card .p2{
+    font-size: 20px;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset:15px;
+    text-decoration-thickness: 1px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.result .cards .card .p1{
+    font-size: 30px;
+    font-weight: 900;
+    color: crimson;
+}
+.result .cards .card img{
+    height: 300px;
+    width: 280px;
+    border-radius: 5px 5px 0 0;
+}
+.RichSection{
+    height: 600px;
+    width: 100%;
+    
+    position: relative;
+    top: 160px;
+}
+.RichSection h1{
+    text-align: center;
+    position: relative;
+    top: 20px;
+}
+.RichSection .cards{
+    height: 400px;
+    width: 95%;
+    position: relative;
+    top: 50px;
+    left: 2.5%;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    overflow: hidden;
+    
+}
+@keyframes slide {
+    50%{
+        transform: translate(-500px);
+    }
+    100%{
+        transform: translate(500px);
+    }
+    
+}
+.RichSection .cards .card{
+    height: 360px;
+    width: 280px;
+    border-radius: 5px;
+    
+    background-color: pink;
+    animation: slide 6s ease infinite;
+}
+.RichSection .cards .card img{
+    height: 300px;
+    width: inherit;
+}
+.RichSection .cards1{
+    height: 400px;
+    width: 95%;
+    position: relative;
+    top: 50px;
+    left: 2.5%;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    overflow: hidden;
+    
+}
+@keyframes slide1 {
+    50%{
+        transform: translate(500px);
+    }
+    100%{
+        transform: translate(-500px);
+    }
+    
+}
+.RichSection .cards1 .card{
+    height: 360px;
+    width: 280px;
+    border-radius: 5px;
+    
+    background-color: pink;
+    animation: slide1 6s ease infinite;
+}
+.RichSection .cards1 .card img{
+    height: 300px;
+    width: inherit;
+}
+
+.about{
+    min-height: 550px;
+    width: 100%;
+   
+    margin-top: 450px;
+    display: flex;
+}
+.about .first,.about .second{
+    height: 550px;
+    width: 50%;
+    /* background-color: orange;
+    border: solid; */
+}
+.about .first{
+    display: flex;
+    justify-content: center;
+}
+.about .first img{
+    height: inherit;
+    width: 50%;
+}
+.about .second{
+    padding: 10px;
+}
+.about .second h2{
+    color: crimson;
+    margin-top: 20px;
+}
+.about .second h1{
+    font-size: 35px;
+    margin-top: 20px;
+}
+.about .second p{
+    font-size: 20px;
+    line-height: 30px;
+    margin-top: 30px;
+}
+.about button{
+    padding: 5px 10px;
+    background-color: #d9023e;
+    margin-top: 20px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+}
+.about button:hover{
+    background-color: white;
+    border: 1px solid crimson;
+    color: crimson;
+}
+.services{
+    margin-top: 100px;
+    min-height: 600px;
+    width: 100%;
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.services .subParent{
+    min-height: 500px;
+    width: 85%;
+    background-color: aqua;
+    display: grid;
+    padding: 20px;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 20px;
+}
+.services .card{
+    min-height: 400px;
+    width: 300px;
+    background-color: crimson;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    border-radius: 5px;
+}
+.services .card img{
+    height: inherit;
+    width: inherit;
+    margin-left: -20px;
+}
+
+
+
+
+
+footer{
+    height: 400px;
+    width: 100%;
+    background-color: crimson;
+
+}
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 100px;
+}
+
+footer .curve{
+    height: 60px;
+    width: 100%;
+    background-color: white;
+    border-radius: 0 0 50% 50%;
+}
+
+footer .logo{
+    position: absolute;
+    margin-top: 50px;
+}
+
+footer div{
+    color: white;
+    text-decoration: none;
+}
+
+.footer div a{
+    text-decoration: none;
+    color: white;
+    font-weight: 100px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .mainParent .sec1{
+   height: 480px;
+    width: 100%;
+    background-color: rgb(213, 192, 192);
+    position: relative;
+    top: 100px;
+}
+.mainParent .sec1 h1{
+    text-align: center;
+    padding: 40px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+   
+}
+.maindiv{
+    height: 250px;
+    width: 100%;
+    background-color: yellow;
+    display: flex;
+    justify-content: center ;
+    gap: 10px;
+    padding: 25px;
+
+}
+.box{
+    height: 200px;
+    width: 15%;
+    background-color: blue;
+    
+  
+
+}
+.one i{
+    font-size: 50px;
+    position: relative;
+    top: 40px;
+    left: 80px;
+  
+}
+.one h3{
+    font-size: 50px;
+    position: relative;
+    top: 15px;
+    left: 5px;
+    font-size: 20px;
+    padding-bottom: 10px;
+    border-bottom: solid;
+   
+}
+.one .p1{
+    color: white;
+    position: relative;
+    padding-top: 10px;
+    top: 15px;
+    left: 5px;
+    font-size: 10px;} 
